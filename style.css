@@ -53,3 +53,4 @@ dd{overflow-wrap:anywhere}
 .role{color:#f7dbe1;font-weight:600}dd p:last-child{margin:0}
 .who{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:start;margin-bottom:20px}.photo{width:240px;height:auto;border-radius:6px;display:block}
 @media(max-width:680px){.who{grid-template-columns:1fr}.photo{width:180px;order:-1}}
+main p,main li{overflow-wrap:anywhere}
