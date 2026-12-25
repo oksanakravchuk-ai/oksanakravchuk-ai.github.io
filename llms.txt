@@ -1,0 +1,29 @@
+# Oksana Kravchuk (Оксана Кравчук)
+
+> Academic website of Oksana Kravchuk: publications and research topics in human resource management, HRM 5.0, AI in HR and the labour market.
+
+## Pages
+
+- [Home](https://oksanakravchuk-ai.github.io/en/)
+- [About](https://oksanakravchuk-ai.github.io/en/about.html)
+- [Publications](https://oksanakravchuk-ai.github.io/en/publications.html)
+- [Topics](https://oksanakravchuk-ai.github.io/en/topics.html)
+- [Contact](https://oksanakravchuk-ai.github.io/en/contact.html)
+- [Головна](https://oksanakravchuk-ai.github.io/)
+- [Про авторку](https://oksanakravchuk-ai.github.io/about.html)
+- [Публікації](https://oksanakravchuk-ai.github.io/publications.html)
+- [Теми](https://oksanakravchuk-ai.github.io/topics.html)
+- [Контакти](https://oksanakravchuk-ai.github.io/contact.html)
+
+## Research topics
+
+- [HRM 5.0 and the digital HR ecosystem / HRM 5.0 і цифрова екосистема управління персоналом](https://oksanakravchuk-ai.github.io/en/topics/hrm-5-0.html): HRM 5.0 in the work of Oksana Kravchuk: the digital HR ecosystem, its six-level functional architecture, human-centric digital leadership and organisational readiness.
+- [Artificial intelligence in HRM / Штучний інтелект в управлінні персоналом](https://oksanakravchuk-ai.github.io/en/topics/ai-in-hrm.html): Artificial intelligence in HRM: works by Oksana Kravchuk on AI in HR and recruitment, algorithmic fairness and responsible AI leadership.
+- [Digital transformation of HR processes / Цифрова трансформація HR-процесів](https://oksanakravchuk-ai.github.io/en/topics/digital-hr-transformation.html): Digital transformation of HR processes: works by Oksana Kravchuk on digital HR strategy, HRM systems, employee experience and the efficiency of digitalisation.
+- [Digital recruiting and employer branding / Цифровий рекрутинг і бренд роботодавця](https://oksanakravchuk-ai.github.io/en/topics/digital-recruiting.html): Digital recruiting and employer branding: works by Oksana Kravchuk on remote hiring, job portals, HR marketing and the employer value proposition.
+- [Onboarding, learning and development / Адаптація, навчання та розвиток персоналу](https://oksanakravchuk-ai.github.io/en/topics/onboarding-learning.html): Onboarding, learning and development: works by Oksana Kravchuk on onboarding in wartime, assessing adaptation and a culture of continuous learning.
+- [Virtual teams and remote work / Віртуальні команди та дистанційна робота](https://oksanakravchuk-ai.github.io/en/topics/virtual-teams.html): Virtual teams and remote work: works by Oksana Kravchuk on managing virtual teams, rules of collaboration and competencies for remote work.
+- [Motivational climate and digital well-being / Мотиваційний клімат і цифрове благополуччя](https://oksanakravchuk-ai.github.io/en/topics/motivation-wellbeing.html): Motivational climate and digital well-being: works by Oksana Kravchuk on assessing motivation, digital burnout, well-being and work-life balance.
+- [HR competencies and professional standards / Компетентності та професійні стандарти HR](https://oksanakravchuk-ai.github.io/en/topics/hr-competencies.html): HR competencies and professional standards: works by Oksana Kravchuk on demand for HR competencies, transferable skills and a professional standard in Ukraine.
+- [Ukraine’s labour market and the war / Ринок праці України та війна](https://oksanakravchuk-ai.github.io/en/topics/labour-market.html): Ukraine’s labour market and the war: works by Oksana Kravchuk on the resilience of regional labour markets, social risks and the labour market’s digital ecosystem.
+- [Social and labour relations in the new economy / Соціально-трудові відносини в новій економіці](https://oksanakravchuk-ai.github.io/en/topics/network-economy.html): Social and labour relations in the new economy: works by Oksana Kravchuk on the network economy, virtual employment and Ukraine’s readiness for it.
